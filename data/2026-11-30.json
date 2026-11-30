@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "capturedAt": "2026-11-30T20:29:16.067Z",
+  "capturedAt": "2026-11-30T20:31:54.394Z",
   "source": "eastmoney:getTopicZTPool",
   "universe": "沪深A股，剔除ST与北交所",
   "analysis": {
@@ -1901,7 +1901,7 @@
       "floatMv": 13738504634.8,
       "firstSeal": "10:52:06",
       "lastSeal": "13:40:06",
-      "broken": 9,
+      "broken": 8,
       "industry": "汽车零部",
       "daysBoard": "2天2板",
       "reason": "人形机器人+智元合作+PEEK材料",
