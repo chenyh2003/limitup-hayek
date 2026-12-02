@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:55:55.919Z",
+  "updatedAt": "2026-12-02T05:00:55.453Z",
   "window": 7,
   "days": {
     "2026-10-20": {
@@ -229,17 +229,17 @@
     "2026-11-27": {
       "prevDate": "2026-11-26",
       "prevCount": 65,
-      "continueCount": 26,
-      "rate": 0.4,
-      "avg7": 0.3063,
+      "continueCount": 29,
+      "rate": 0.4462,
+      "avg7": 0.314,
       "avg7Days": 6
     },
     "2026-11-30": {
       "prevDate": "2026-11-27",
-      "prevCount": 301,
-      "continueCount": 122,
-      "rate": 0.4053,
-      "avg7": 0.3204,
+      "prevCount": 413,
+      "continueCount": 145,
+      "rate": 0.3511,
+      "avg7": 0.3193,
       "avg7Days": 7
     },
     "2026-12-01": {
@@ -247,7 +247,7 @@
       "prevCount": 221,
       "continueCount": 21,
       "rate": 0.095,
-      "avg7": 0.3154,
+      "avg7": 0.3142,
       "avg7Days": 7
     }
   }
