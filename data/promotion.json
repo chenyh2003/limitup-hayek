@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:26:32.992Z",
+  "updatedAt": "2026-12-07T20:34:16.813Z",
   "window": 7,
   "days": {
     "2026-10-20": {
@@ -223,55 +223,63 @@
       "prevCount": 51,
       "continueCount": 14,
       "rate": 0.2745,
-      "avg7": 0.2645,
-      "avg7Days": 2
+      "avg7": 0.2745,
+      "avg7Days": 1
     },
     "2026-11-27": {
       "prevDate": "2026-11-26",
       "prevCount": 65,
       "continueCount": 24,
       "rate": 0.3692,
-      "avg7": 0.2994,
-      "avg7Days": 3
+      "avg7": 0.3219,
+      "avg7Days": 2
     },
     "2026-11-30": {
       "prevDate": "2026-11-27",
       "prevCount": 399,
-      "continueCount": 138,
-      "rate": 0.3459,
-      "avg7": 0.311,
-      "avg7Days": 4
+      "continueCount": 126,
+      "rate": 0.3158,
+      "avg7": 0.3198,
+      "avg7Days": 3
     },
     "2026-12-01": {
       "prevDate": "2026-11-30",
-      "prevCount": 221,
-      "continueCount": 21,
-      "rate": 0.095,
-      "avg7": 0.2678,
-      "avg7Days": 5
+      "prevCount": 200,
+      "continueCount": 18,
+      "rate": 0.09,
+      "avg7": 0.2624,
+      "avg7Days": 4
     },
     "2026-12-02": {
       "prevDate": "2026-12-01",
       "prevCount": 64,
-      "continueCount": 12,
-      "rate": 0.1875,
-      "avg7": 0.2544,
-      "avg7Days": 6
+      "continueCount": 9,
+      "rate": 0.1406,
+      "avg7": 0.238,
+      "avg7Days": 5
     },
     "2026-12-03": {
       "prevDate": "2026-12-02",
-      "prevCount": 77,
-      "continueCount": 10,
-      "rate": 0.1299,
-      "avg7": 0.2366,
-      "avg7Days": 7
+      "prevCount": 67,
+      "continueCount": 11,
+      "rate": 0.1642,
+      "avg7": 0.2257,
+      "avg7Days": 6
     },
     "2026-12-04": {
       "prevDate": "2026-12-03",
       "prevCount": 87,
       "continueCount": 10,
       "rate": 0.1149,
-      "avg7": 0.2167,
+      "avg7": 0.2099,
+      "avg7Days": 7
+    },
+    "2026-12-07": {
+      "prevDate": "2026-12-04",
+      "prevCount": 37,
+      "continueCount": 10,
+      "rate": 0.2703,
+      "avg7": 0.2093,
       "avg7Days": 7
     }
   }
