@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "capturedAt": "2026-12-11T00:36:13.512Z",
+  "capturedAt": "2026-12-11T00:44:10.386Z",
   "source": "eastmoney:getTopicZTPool",
   "universe": "沪深A股，剔除ST与北交所",
   "analysis": {
@@ -1232,26 +1232,6 @@
       "mainBusiness": "动保产品、植保产品、食品添加剂及其他的研发、生产和销售"
     },
     {
-      "code": "300859",
-      "name": "西域旅游",
-      "stage": "零售",
-      "lianban": 1,
-      "boardLabel": "首板",
-      "changePct": 20.01,
-      "price": 24.53,
-      "amount": 535425216,
-      "sealFund": 6179082,
-      "turnover": 14.89,
-      "floatMv": 3802150000,
-      "firstSeal": "10:18:12",
-      "lastSeal": "14:55:36",
-      "broken": 3,
-      "industry": "旅游及景",
-      "daysBoard": "1天1板",
-      "reason": "旅游及酒店+国有股份划转+新疆文旅",
-      "mainBusiness": "道路旅客运输、索道业务、游船观光、温泉及酒店、旅行社、旅游演艺"
-    },
-    {
       "code": "000430",
       "name": "张家界",
       "stage": "零售",
@@ -1270,6 +1250,26 @@
       "daysBoard": "1天1板",
       "reason": "旅游及酒店+大庸古城+入境游+国企改革",
       "mainBusiness": "(1)旅游景区经营、主要运营宝峰湖景区、大庸古城、(2)旅游客运、主要包括环保客运、观光电车、(3)旅行社经营、主要为张家界中旅、(4)旅游客运索道经营、主要为杨家界索道、(5)其他业务、主要包括酒店经营(以张国际酒店为主)、房屋租赁等"
+    },
+    {
+      "code": "300859",
+      "name": "西域旅游",
+      "stage": "零售",
+      "lianban": 1,
+      "boardLabel": "首板",
+      "changePct": 20.01,
+      "price": 24.53,
+      "amount": 535425216,
+      "sealFund": 3443987,
+      "turnover": 14.89,
+      "floatMv": 3802150000,
+      "firstSeal": "10:18:12",
+      "lastSeal": "14:55:36",
+      "broken": 3,
+      "industry": "旅游及景",
+      "daysBoard": "1天1板",
+      "reason": "旅游及酒店+国有股份划转+新疆文旅",
+      "mainBusiness": "道路旅客运输、索道业务、游船观光、温泉及酒店、旅行社、旅游演艺"
     }
   ]
 }
