@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:46:40.181Z",
+  "updatedAt": "2026-12-12T00:50:47.545Z",
   "window": 7,
   "days": {
     "2026-10-20": {
@@ -301,17 +301,17 @@
     "2026-12-10": {
       "prevDate": "2026-12-09",
       "prevCount": 53,
-      "continueCount": 13,
-      "rate": 0.2453,
-      "avg7": 0.1972,
+      "continueCount": 7,
+      "rate": 0.1321,
+      "avg7": 0.181,
       "avg7Days": 7
     },
     "2026-12-11": {
       "prevDate": "2026-12-10",
-      "prevCount": 59,
-      "continueCount": 15,
-      "rate": 0.2542,
-      "avg7": 0.2067,
+      "prevCount": 32,
+      "continueCount": 8,
+      "rate": 0.25,
+      "avg7": 0.19,
       "avg7Days": 7
     }
   }
