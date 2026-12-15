@@ -1,12 +1,12 @@
 {
   "date": "2026-12-14",
-  "capturedAt": "2026-12-15T03:31:54.004Z",
+  "capturedAt": "2026-12-15T03:54:49.179Z",
   "source": "eastmoney:getTopicZTPool",
   "universe": "沪深A股，剔除ST与北交所",
   "analysis": {
     "enabled": true,
-    "withReason": 50,
-    "withMainBusiness": 50
+    "withReason": 47,
+    "withMainBusiness": 47
   },
   "signals": [
     {
@@ -42,27 +42,27 @@
       "projectedMa5": 30.5
     }
   ],
-  "total": 50,
+  "total": 47,
   "stages": [
     {
       "key": "科技",
-      "count": 15,
-      "share": 0.3
+      "count": 14,
+      "share": 0.2978723404255319
     },
     {
       "key": "能源",
-      "count": 12,
-      "share": 0.24
+      "count": 11,
+      "share": 0.23404255319148937
     },
     {
       "key": "交通",
       "count": 1,
-      "share": 0.02
+      "share": 0.02127659574468085
     },
     {
       "key": "制造加工",
-      "count": 13,
-      "share": 0.26
+      "count": 12,
+      "share": 0.2553191489361702
     },
     {
       "key": "外贸",
@@ -72,22 +72,22 @@
     {
       "key": "零售",
       "count": 4,
-      "share": 0.08
+      "share": 0.0851063829787234
     },
     {
       "key": "终端消费品",
       "count": 4,
-      "share": 0.08
+      "share": 0.0851063829787234
     }
   ],
   "unclassified": 1,
   "boards": {
-    "first": 35,
+    "first": 32,
     "second": 10,
     "thirdPlus": 5,
     "max": 6
   },
-  "center": 2.98,
+  "center": 3.02,
   "centerLabel": "中游",
   "strongestStage": "科技",
   "stocks": [
@@ -181,8 +181,8 @@
       "price": 26.08,
       "amount": 1186523680,
       "sealFund": 11425648,
-      "turnover": 11.56,
-      "floatMv": 10458080000,
+      "turnover": 12.07,
+      "floatMv": 3717996167.28125,
       "firstSeal": "09:39:32",
       "lastSeal": "14:55:47",
       "broken": 2,
@@ -632,26 +632,6 @@
       "mainBusiness": "生猪的养殖与销售、饲料生产与销售及屠宰加工业务"
     },
     {
-      "code": "603595",
-      "name": "东尼电子",
-      "stage": "科技",
-      "lianban": 1,
-      "boardLabel": "首板",
-      "changePct": 10,
-      "price": 29.26,
-      "amount": 192098051,
-      "sealFund": 60173190,
-      "turnover": 2.87,
-      "floatMv": 6801262458.76,
-      "firstSeal": "09:53:08",
-      "lastSeal": "10:37:50",
-      "broken": 1,
-      "industry": "消费电子",
-      "daysBoard": "1天1板",
-      "reason": "碳化硅衬底+消费电子+摘帽",
-      "mainBusiness": "专注于超微细合金线材、金属基复合材料及其它新材料的应用研发、生产与销售"
-    },
-    {
       "code": "002992",
       "name": "宝明科技",
       "stage": "科技",
@@ -710,26 +690,6 @@
       "daysBoard": "1天1板",
       "reason": "热电联产+煤炭+新能源转型+央企",
       "mainBusiness": "销售电力产品和热力产品"
-    },
-    {
-      "code": "600475",
-      "name": "华光环能",
-      "stage": "能源",
-      "lianban": 1,
-      "boardLabel": "首板",
-      "changePct": 10.01,
-      "price": 11.54,
-      "amount": 102062010,
-      "sealFund": 51788242,
-      "turnover": 0.96,
-      "floatMv": 10880901312.66,
-      "firstSeal": "09:54:33",
-      "lastSeal": "09:54:33",
-      "broken": 0,
-      "industry": "电力",
-      "daysBoard": "1天1板",
-      "reason": "算力+氢能+微电网+无锡国资",
-      "mainBusiness": "主要围绕环保与能源两大领域开展设计咨询、设备制造、工程建设、运营管理、投资等一体化业务、主营业务领域未发生重大变化。具体包括:1、环保领域(主要为固废处置)的专业设计、环保设备制造、工程建设、处置运营的全产业链系统解决方案和综合服务、2、能源领域的锅炉设计制造、传统及新能源电力工程总包、热电运营、光伏电站运营的全产业链业务"
     },
     {
       "code": "002838",
@@ -1030,26 +990,6 @@
       "daysBoard": "1天1板",
       "reason": "收购升达康+AI PCB+华为客户",
       "mainBusiness": "第三方评估业务、项目管理业务、其他业务"
-    },
-    {
-      "code": "000572",
-      "name": "海马汽车",
-      "stage": "制造加工",
-      "lianban": 1,
-      "boardLabel": "首板",
-      "changePct": 9.93,
-      "price": 3.1,
-      "amount": 382096736,
-      "sealFund": 13071460,
-      "turnover": 7.63,
-      "floatMv": 5090984507.7,
-      "firstSeal": "09:51:39",
-      "lastSeal": "13:07:36",
-      "broken": 3,
-      "industry": "乘用车",
-      "daysBoard": "1天1板",
-      "reason": "汽车整车+氢能汽车+海南自贸港",
-      "mainBusiness": "汽车及动力总成的研发、制造、销售及服务"
     },
     {
       "code": "605068",
