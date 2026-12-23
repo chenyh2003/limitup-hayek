@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:50:13.156Z",
+  "updatedAt": "2026-12-23T14:41:16.127Z",
   "days": [
     {
       "date": "2026-10-26",
@@ -941,6 +941,29 @@
         "max": 4
       },
       "center": 3.97,
+      "centerLabel": "中游",
+      "strongestStage": "制造加工"
+    },
+    {
+      "date": "2026-12-23",
+      "total": 32,
+      "stages": {
+        "科技": 6,
+        "能源": 4,
+        "交通": 1,
+        "制造加工": 13,
+        "外贸": 0,
+        "零售": 2,
+        "终端消费品": 5
+      },
+      "unclassified": 1,
+      "boards": {
+        "first": 27,
+        "second": 4,
+        "thirdPlus": 1,
+        "max": 5
+      },
+      "center": 3.74,
       "centerLabel": "中游",
       "strongestStage": "制造加工"
     }
