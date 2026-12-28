@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:07:21.926Z",
+  "updatedAt": "2026-12-28T18:13:21.276Z",
   "window": 7,
   "days": {
     "2026-10-20": {
@@ -348,10 +348,10 @@
     },
     "2026-12-18": {
       "prevDate": "2026-12-17",
-      "prevCount": 45,
+      "prevCount": 47,
       "continueCount": 10,
-      "rate": 0.2222,
-      "avg7": 0.2361,
+      "rate": 0.2128,
+      "avg7": 0.2314,
       "avg7Days": 2
     },
     "2026-12-21": {
@@ -359,7 +359,7 @@
       "prevCount": 50,
       "continueCount": 9,
       "rate": 0.18,
-      "avg7": 0.2174,
+      "avg7": 0.2143,
       "avg7Days": 3
     },
     "2026-12-22": {
@@ -367,7 +367,7 @@
       "prevCount": 86,
       "continueCount": 12,
       "rate": 0.1395,
-      "avg7": 0.1979,
+      "avg7": 0.1956,
       "avg7Days": 4
     },
     "2026-12-23": {
@@ -375,31 +375,31 @@
       "prevCount": 32,
       "continueCount": 5,
       "rate": 0.1563,
-      "avg7": 0.1896,
+      "avg7": 0.1877,
       "avg7Days": 5
     },
     "2026-12-24": {
       "prevDate": "2026-12-23",
       "prevCount": 32,
-      "continueCount": 7,
-      "rate": 0.2188,
-      "avg7": 0.1945,
+      "continueCount": 8,
+      "rate": 0.25,
+      "avg7": 0.1981,
       "avg7Days": 6
     },
     "2026-12-25": {
       "prevDate": "2026-12-24",
-      "prevCount": 60,
-      "continueCount": 6,
-      "rate": 0.1,
-      "avg7": 0.181,
+      "prevCount": 62,
+      "continueCount": 7,
+      "rate": 0.1129,
+      "avg7": 0.1859,
       "avg7Days": 7
     },
     "2026-12-28": {
       "prevDate": "2026-12-25",
-      "prevCount": 24,
+      "prevCount": 23,
       "continueCount": 6,
-      "rate": 0.25,
-      "avg7": 0.181,
+      "rate": 0.2609,
+      "avg7": 0.1875,
       "avg7Days": 7
     }
   }
