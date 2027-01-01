@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:00:08.742Z",
+  "updatedAt": "2027-01-01T16:05:59.783Z",
   "window": 7,
   "days": {
     "2026-10-20": {
@@ -372,10 +372,10 @@
     },
     "2026-12-23": {
       "prevDate": "2026-12-22",
-      "prevCount": 32,
+      "prevCount": 25,
       "continueCount": 5,
-      "rate": 0.1563,
-      "avg7": 0.1563,
+      "rate": 0.2,
+      "avg7": 0.2,
       "avg7Days": 1
     },
     "2026-12-24": {
@@ -383,47 +383,47 @@
       "prevCount": 32,
       "continueCount": 4,
       "rate": 0.125,
-      "avg7": 0.1406,
+      "avg7": 0.1625,
       "avg7Days": 2
     },
     "2026-12-25": {
       "prevDate": "2026-12-24",
-      "prevCount": 51,
-      "continueCount": 5,
-      "rate": 0.098,
-      "avg7": 0.1264,
+      "prevCount": 57,
+      "continueCount": 6,
+      "rate": 0.1053,
+      "avg7": 0.1434,
       "avg7Days": 3
     },
     "2026-12-28": {
       "prevDate": "2026-12-25",
       "prevCount": 24,
-      "continueCount": 6,
-      "rate": 0.25,
-      "avg7": 0.1573,
+      "continueCount": 3,
+      "rate": 0.125,
+      "avg7": 0.1388,
       "avg7Days": 4
     },
     "2026-12-29": {
       "prevDate": "2026-12-28",
-      "prevCount": 44,
-      "continueCount": 6,
-      "rate": 0.1364,
-      "avg7": 0.1531,
+      "prevCount": 39,
+      "continueCount": 7,
+      "rate": 0.1795,
+      "avg7": 0.147,
       "avg7Days": 5
     },
     "2026-12-30": {
       "prevDate": "2026-12-29",
-      "prevCount": 52,
-      "continueCount": 7,
-      "rate": 0.1346,
-      "avg7": 0.15,
+      "prevCount": 60,
+      "continueCount": 8,
+      "rate": 0.1333,
+      "avg7": 0.1447,
       "avg7Days": 6
     },
     "2026-12-31": {
       "prevDate": "2026-12-30",
-      "prevCount": 41,
-      "continueCount": 7,
-      "rate": 0.1707,
-      "avg7": 0.153,
+      "prevCount": 33,
+      "continueCount": 6,
+      "rate": 0.1818,
+      "avg7": 0.15,
       "avg7Days": 7
     },
     "2027-01-01": {
@@ -431,7 +431,7 @@
       "prevCount": 76,
       "continueCount": 76,
       "rate": 1,
-      "avg7": 0.2735,
+      "avg7": 0.2643,
       "avg7Days": 7
     }
   }
